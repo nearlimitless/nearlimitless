@@ -11,6 +11,7 @@
 
 ```html
 
-... a work in progress (portfolio: https://nearlimitless.github.io/web-portfolio/)
+... a work in progress 
 
 ```
+[Live Demo](https://nearlimitless.github.io/web-portfolio/)
