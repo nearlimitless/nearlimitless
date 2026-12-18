@@ -14,4 +14,4 @@
 ... a work in progress 
 
 ```
-[Live Demo](https://nearlimitless.github.io/web-portfolio/)
+[Visit my Portfolio here!](https://nearlimitless.github.io/web-portfolio/)
